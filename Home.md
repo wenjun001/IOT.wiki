@@ -55,6 +55,84 @@ turn off light
 	}
 }
 
+---------------
+ask beep open room camara
+
+{
+	"version": "1.0",
+	"session": {
+		"new": true,
+		"sessionId": "amzn1.echo-api.session.72f6a438-286d-44d6-870d-4e0a8a44cd0a",
+		"application": {
+			"applicationId": "amzn1.ask.skill.9a732b67-5f4f-4898-8587-bc0686f85c53"
+		},
+		"user": {
+			"userId": "amzn1.ask.account.AFMZE3TVVGAEFVCWO6RLFDCMC2YTPJ5SGVQQZY2RE6LCYZLTARZX2QAALIEXCHAMRDBFNOLXKHNC6CIIVV2PUPAYFTKE77M7OL3BPQAQ2DLAY5BOMS35456Z2XEYTAIKLSCJNZ6AKMXWLKJ5DCJ4DNZ5W43YMI63ZWNFYJCI2UBEKU2LXQAACXR7AOGLNKNTHE3DHFA42ZN6D3A"
+		}
+	},
+	"context": {
+		"AudioPlayer": {
+			"playerActivity": "IDLE"
+		},
+		"Display": {},
+		"System": {
+			"application": {
+				"applicationId": "amzn1.ask.skill.9a732b67-5f4f-4898-8587-bc0686f85c53"
+			},
+			"user": {
+				"userId": "amzn1.ask.account.AFMZE3TVVGAEFVCWO6RLFDCMC2YTPJ5SGVQQZY2RE6LCYZLTARZX2QAALIEXCHAMRDBFNOLXKHNC6CIIVV2PUPAYFTKE77M7OL3BPQAQ2DLAY5BOMS35456Z2XEYTAIKLSCJNZ6AKMXWLKJ5DCJ4DNZ5W43YMI63ZWNFYJCI2UBEKU2LXQAACXR7AOGLNKNTHE3DHFA42ZN6D3A"
+			},
+			"device": {
+				"deviceId": "amzn1.ask.device.AEDS2SSO4GTHNHR5X5TTT4SACOT46UNBKPNPTKEDSIXD6APU7H6JDWCCEUUVTF2VBECKUCYS2BQ6Y7XZI3RIE5WEGOYZNBBZ3CENIUE2IIV5F3C6NZXLVGMOR5WRPOGIATFWJFDSHXMZBXMI52UAG3QMEUYZMTEDBLXT3LVP7G2KLD6LOEYOU",
+				"supportedInterfaces": {
+					"AudioPlayer": {},
+					"Display": {
+						"templateVersion": "1.0",
+						"markupVersion": "1.0"
+					}
+				}
+			},
+			"apiEndpoint": "https://api.amazonalexa.com",
+			"apiAccessToken": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjEifQ.eyJhdWQiOiJodHRwczovL2FwaS5hbWF6b25hbGV4YS5jb20iLCJpc3MiOiJBbGV4YVNraWxsS2l0Iiwic3ViIjoiYW16bjEuYXNrLnNraWxsLjlhNzMyYjY3LTVmNGYtNDg5OC04NTg3LWJjMDY4NmY4NWM1MyIsImV4cCI6MTUyNjQxODAyMCwiaWF0IjoxNTI2NDE0NDIwLCJuYmYiOjE1MjY0MTQ0MjAsInByaXZhdGVDbGFpbXMiOnsiY29uc2VudFRva2VuIjpudWxsLCJkZXZpY2VJZCI6ImFtem4xLmFzay5kZXZpY2UuQUVEUzJTU080R1RITkhSNVg1VFRUNFNBQ09UNDZVTkJLUE5QVEtFRFNJWEQ2QVBVN0g2SkRXQ0NFVVVWVEYyVkJFQ0tVQ1lTMkJRNlk3WFpJM1JJRTVXRUdPWVpOQkJaM0NFTklVRTJJSVY1RjNDNk5aWExWR01PUjVXUlBPR0lBVEZXSkZEU0hYTVpCWE1JNTJVQUczUU1FVVlaTVRFREJMWFQzTFZQN0cyS0xENkxPRVlPVSIsInVzZXJJZCI6ImFtem4xLmFzay5hY2NvdW50LkFGTVpFM1RWVkdBRUZWQ1dPNlJMRkRDTUMyWVRQSjVTR1ZRUVpZMlJFNkxDWVpMVEFSWlgyUUFBTElFWENIQU1SREJGTk9MWEtITkM2Q0lJVlYyUFVQQVlGVEtFNzdNN09MM0JQUUFRMkRMQVk1Qk9NUzM1NDU2WjJYRVlUQUlLTFNDSk5aNkFLTVhXTEtKNURDSjRETlo1VzQzWU1JNjNaV05GWUpDSTJVQkVLVTJMWFFBQUNYUjdBT0dMTktOVEhFM0RIRkE0MlpONkQzQSJ9fQ.VUO_p_9ewBh59ed58yW7cLjpE38U3Owns_B3STKJT7vkMmd62-koVDFZzH4gLLxAWC5TeuuZOo4L2uY50U1hUOoa9KFG0dumKGlAGNfSzFUoKuT67W8wCqP60YEVrmIfwAGNWF0-oceQyLC2iO-_5M8Ltk2sHApm9xp-FC2y2cK8ob4Xeyjb1Gm_62K5xgiDCL0TeT_2YRsFLuJsB6tXAXkoaA2L_ix_b6PehroYnVgtKyo29qMWPmUPpLSW6xDB155UGUddSwllYU0OSC30yr9GAw0-PwMEblvbb0AvifzmPMPms623p9uc0hphe51LZ-9p3jmwMh1S9zt1EXDMLQ"
+		}
+	},
+	"request": {
+		"type": "IntentRequest",
+		"requestId": "amzn1.echo-api.request.bdcf6c02-b40a-41d5-92ff-a8090ae9f9ac",
+		"timestamp": "2018-05-15T20:00:20Z",
+		"locale": "en-US",
+		"intent": {
+			"name": "opencamara",
+			"confirmationStatus": "NONE",
+			"slots": {
+				"place": {
+					"name": "place",
+					"value": "room",
+					"resolutions": {
+						"resolutionsPerAuthority": [
+							{
+								"authority": "amzn1.er-authority.echo-sdk.amzn1.ask.skill.9a732b67-5f4f-4898-8587-bc0686f85c53.homeplace",
+								"status": {
+									"code": "ER_SUCCESS_MATCH"
+								},
+								"values": [
+									{
+										"value": {
+											"name": "room",
+											"id": "fef2576d54dbde017a3a8e4df699ef6d"
+										}
+									}
+								]
+							}
+						]
+					},
+					"confirmationStatus": "NONE"
+				}
+			}
+		}
+	}
+}
+
 
 
 
