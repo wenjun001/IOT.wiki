@@ -1,5 +1,6 @@
 Welcome to the IOT wiki!
-
+sudo apt-get install ros-kinetic-rosbridge-suite
+roslaunch rosbridge_server rosbridge_websocket.launch
 
 Requst from Alex:
 
