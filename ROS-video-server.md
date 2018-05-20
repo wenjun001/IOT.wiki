@@ -30,7 +30,8 @@ Run it:
 
 roslaunch web_video_server web_video.launch
 
-http://127.0.0.1:18080/stream_viewer?topic=/image_raw 
+http://127.0.0.1:18080/
+http://localhost:18080/stream_viewer?topic=/webcam/image_raw
 
 Detail see:
 
