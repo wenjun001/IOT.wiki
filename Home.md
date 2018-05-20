@@ -1,10 +1,25 @@
 Welcome to the IOT wiki!
+
+ROS Master and websocket server:
+
+
 sudo apt-get install ros-kinetic-rosbridge-suite
+
+export ROS_MASTER_URI=http://192.168.1.16:11311
+export ROS_HOSTNAME=192.168.1.16
+
 roslaunch rosbridge_server rosbridge_websocket.launch
+
+
 rostopic echo /alexa_command
+
+
 rosrun image_view video_recorder image:="/webcam/image_raw" _filename:="/home/wma/video.avi"
 
+
 roslaunch  video_stream_opencv webcam.launch
+
+
 rosrun image_view image_view image:=/webcam/image_raw _autosize:=true
 
 Requst from Alex:
