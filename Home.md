@@ -20,7 +20,6 @@ roslaunch rosbridge_server rosbridge_websocket.launch
 rostopic echo /alexa_command
 
 
-rosrun image_view video_recorder image:="/webcam/image_raw" _filename:="/home/wma/video.avi"
 
 sudo apt-get install ros-kinetic-camera-info-manager 
 
@@ -28,6 +27,17 @@ roslaunch  video_stream_opencv webcam.launch
 
 
 rosrun image_view image_view image:=/webcam/image_raw _autosize:=true
+
+rosrun image_view video_recorder image:="/webcam/image_raw" _filename:="/home/wma/video.avi"
+$ls -l `which sh`
+/bin/sh -> dash
+
+$sudo dpkg-reconfigure dash #Select "no" when you're asked
+[...]
+
+$ls -l `which sh`
+/bin/sh -> bash
+
 
 Requst from Alex:
 
