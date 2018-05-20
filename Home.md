@@ -1,4 +1,10 @@
 Welcome to the IOT wiki!
+enable carema and SSL:
+
+sudo raspi-config
+
+go to interface to select YES
+
 
 ROS Master and websocket server:
 
