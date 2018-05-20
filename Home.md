@@ -16,6 +16,7 @@ rostopic echo /alexa_command
 
 rosrun image_view video_recorder image:="/webcam/image_raw" _filename:="/home/wma/video.avi"
 
+sudo apt-get install ros-kinetic-camera-info-manager 
 
 roslaunch  video_stream_opencv webcam.launch
 
