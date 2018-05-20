@@ -13,7 +13,7 @@ mkdir launch
 gedit web_video.launch
 <launch>
   <node pkg="web_video_server" type="web_video_server" name="web_video_server_1" output="screen">
-    <param name="port" type="int" value="8080" />
+    <param name="port" type="int" value="18080" />
     <param name="address" type="string" value="127.0.0.1" />
     <param name="server_threads" type="int" value="1" />
     <param name="ros_threads" type="string" value="2" />
@@ -30,7 +30,7 @@ Run it:
 
 roslaunch web_video_server web_video.launch
 
-
+http://127.0.0.1:18080/stream_viewer?topic=/image_raw 
 
 Detail see:
 
