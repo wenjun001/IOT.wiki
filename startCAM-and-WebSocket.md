@@ -39,3 +39,17 @@ echo "start websocket server"
 
 roslaunch rosbridge_server rosbridge_websocket.launch
 
+
+USB camera
+ mkdir -p ~/catkin_ws/src    
+ cd ~/catkin_ws/src   
+ catkin_init_workspace  
+ cd ..  
+ catkin_make  
+ source devel/setup.bash
+
+cd src  
+git clone  https://github.com/bosch-ros-pkg/usb_cam.git usb_cam  
+  
+rosrun usb_cam usb_cam_node
+
