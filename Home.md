@@ -1,3 +1,5 @@
+https://help.ubuntu.com/community/SwapFaq
+
 Welcome to the IOT wiki!
 enable carema and SSL:
 sudo apt-get install chromium-browser
