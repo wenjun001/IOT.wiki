@@ -1,6 +1,6 @@
 Welcome to the IOT wiki!
 enable carema and SSL:
-
+sudo apt-get install chromium-browser
 sudo raspi-config
 
 go to interface to select YES
